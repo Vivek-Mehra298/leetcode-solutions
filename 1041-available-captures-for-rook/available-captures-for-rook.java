@@ -7,12 +7,19 @@ class Solution {
         int rRow = 0;
         int rCol = 0;
 
+        boolean getCheck=false;
+
         for (int i = 0; i < row; i++) {
             for (int j = 0; j < col; j++) {
                 if (board[i][j] == 'R') {
                     rRow = i;
                     rCol = j;
+                    getCheck=true;
+                    break;
                 }
+            }
+            if(getCheck){
+                break;
             }
         }
         System.out.println(rRow + " " + rCol);
